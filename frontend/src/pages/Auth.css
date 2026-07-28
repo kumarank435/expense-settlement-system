@@ -1,0 +1,116 @@
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(196, 98, 61, 0.08), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(124, 144, 112, 0.1), transparent 40%),
+        var(--paper);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 40px 36px;
+    box-shadow: 0 4px 24px rgba(31, 36, 33, 0.06);
+}
+
+.auth-eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--clay);
+    margin-bottom: 8px;
+}
+
+.auth-card h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+}
+
+.auth-subtitle {
+    color: #6B6459;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.auth-form input {
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 15px;
+    background: var(--paper);
+    transition: border-color 0.15s ease;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: var(--clay);
+}
+
+.auth-button {
+    margin-top: 8px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: var(--clay);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.15s ease;
+}
+
+.auth-button:hover:not(:disabled) {
+    background: var(--clay-dark);
+}
+
+.auth-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-error {
+    background: #FDF0EC;
+    color: var(--clay-dark);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+}
+
+.auth-footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: #6B6459;
+}
+
+.auth-footer a {
+    color: var(--clay);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
